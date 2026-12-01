@@ -12,8 +12,6 @@ Visitem também minhas redes socias:
 - [Facebook](https://fb.com/CaraDoLinux)
   - [Fanpage](https://fb.com/AprendendoLinux)
 - [Telegram](https://t.me/HenriqueFagundes)
-  - [Grupo](https://t.me/GrupoAprendendoLinux)
-  - [Canal](https://t.me/AprendendoLinux)
 - [WhatsApp](https://web.whatsapp.com/send?phone=5521981176211)
 
 Meus repositórios de código ficam em [@AprendendoLinux](https://github.com/AprendendoLinux?tab=repositories).
