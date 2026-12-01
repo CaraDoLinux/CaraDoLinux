@@ -2,8 +2,7 @@
 
 Prometo que depois eu completo essa biografia.
 
-Vististem meus sites:
-- [aprendendolinux.com](https://www.aprendendolinux.com)
+Vististem meu site:
 - [henrique.tec.br](https://www.henrique.tec.br)
 
 Visitem também minhas redes socias:
